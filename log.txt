@@ -1,0 +1,9 @@
+------------------------------
+     COMMAND LOG
+------------------------------
+
+   63  cat profile.txt
+   64  cat > commands.txt
+   65  cat commands.txt
+   66  history | tsil -n 5 > log.txt
+   67  history | tail -n 5 > log.txt
