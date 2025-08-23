@@ -1,0 +1,10 @@
+--------------------------------
+   FAVOURITE COMMANDS
+--------------------------------
+
+1. ls - l - Lists files and directories with descriptions
+2. pwd - Shows current directories
+3. cd - change directories
+4. rm -r - Removes files or folders that are filled
+5. mkdir - creates a folder
+
